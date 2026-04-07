@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Accessibility Service configuration for LiveTranslate.
+    Declares only the minimum capabilities needed to read visible text.
+    No touch injection, no gesture control, no key event interception.
+-->
+<accessibility-service
+    xmlns:android="http://schemas.android.com/apk/res/android"
+
+    android:description="@string/accessibility_service_description"
+
+    android:accessibilityEventTypes="typeWindowContentChanged|typeWindowStateChanged"
+
+    android:accessibilityFeedbackType="feedbackGeneric"
+
+    android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows"
+
+    android:canRetrieveWindowContent="true"
+
+    android:notificationTimeout="100"
+
+    android:settingsActivity="com.livetranslate.MainActivity" />

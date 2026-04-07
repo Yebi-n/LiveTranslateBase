@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background: rounded square -->
+  <rect width="512" height="512" rx="112" fill="#1E40AF"/>
+
+  <!-- Speech bubble body -->
+  <path d="M128 152 C128 130 146 112 168 112 L344 112 C366 112 384 130 384 152 L384 272 C384 294 366 312 344 312 L224 312 L176 368 L176 312 L168 312 C146 312 128 294 128 272 Z" fill="white"/>
+
+  <!-- "A" letter (source) -->
+  <text x="172" y="266" font-family="Arial, sans-serif" font-size="110" font-weight="900" fill="#1E40AF" text-anchor="middle">A</text>
+
+  <!-- Arrow -->
+  <text x="256" y="270" font-family="Arial, sans-serif" font-size="72" font-weight="700" fill="#3B82F6" text-anchor="middle">→</text>
+
+  <!-- "가" letter (Korean target) -->
+  <text x="338" y="266" font-family="Arial, sans-serif" font-size="100" font-weight="900" fill="#1E40AF" text-anchor="middle">가</text>
+</svg>

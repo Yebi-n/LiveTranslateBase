@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LiveTranslate</string>
+    <string name="accessibility_service_label">LiveTranslate</string>
+    <string name="accessibility_service_description">LiveTranslate reads on-screen text to provide real-time translation overlays. No screenshots are taken. Text is processed on your device.</string>
+</resources>
